@@ -7,15 +7,17 @@ export const firmContent = {
   nameShort: "Ceballos & González",
   slogan: "Seguridad, comunicación, confianza y soluciones.",
   shortDescription:
-    "Somos un estudio jurídico dedicado a ayudar al trabajador. Te asesoramos en cuestiones laborales, previsionales y civiles.",
+    "Te asesoramos en asuntos laborales, previsionales, civiles e impositivos.",
   longDescription:
-    "Somos un estudio jurídico dedicado a ayudar al trabajador. Te asesoramos en cuestiones laborales, previsionales y civiles. Solucionamos tus problemas.",
+    "Te asesoramos en asuntos laborales, previsionales y civiles. Solucionamos tus problemas.",
   phone: "",
   email: "",
   address: "Jerónimo Salguero 2310, Piso 9°, Dpto. 35, CABA",
   visitNote: "Agendá una cita antes de asistir al estudio.",
   mapsEmbedSrc:
     "https://maps.google.com/maps?q=Jeronimo+Salguero+2310,+CABA&hl=es&z=16&output=embed",
+  dataConsentLabel:
+    "Acepto que mis datos sean utilizados únicamente para responder esta consulta y contactarme sobre mi caso.",
 };
 
 export const aboutContent = {
@@ -63,39 +65,60 @@ export const navItems = [
 
 export const practiceAreasContent = {
   intro:
-    "Nuestro estudio ofrece asesoramiento integral y especializado tanto en derecho del trabajo, como derecho previsional y civil. Desde asesoramiento preventivo, hasta despidos, jubilaciones, sucesiones, divorcios y alimentos. También asesoramos impositivamente. Acompañamos al trabajador en cada etapa del proceso.",
+    "Ofrecemos asesoramiento integral en derecho laboral, previsional, civil y de familia, e impositivo. Desde el asesoramiento preventivo hasta conflictos laborales, jubilaciones, sucesiones, divorcios, alimentos, amparos, desalojos y casos internacionales.",
   areas: [
     {
       title: "Derecho laboral",
+      showOnHome: true,
       summary:
-        "Asesoramos en conflictos laborales desde la etapa prejudicial hasta el juicio en CABA o PBA: despidos, trabajo en negro, telegramas y reclamos ante el SECLO o en tribunales.",
+        "Despidos, trabajo no registrado, accidentes de trabajo y reclamos a ART. Te acompañamos desde el telegrama hasta el juicio, ante el SECLO, las comisiones médicas o en tribunales, en CABA y PBA.",
       imageSrc: "/images/practice/laboral.jpg",
       imageAlt: "Contexto laboral y trabajo cotidiano",
       paragraphs: [
-        "Asesoramos a trabajadores en todas las instancias de un conflicto laboral, desde la etapa prejudicial hasta el litigio ante los tribunales de CABA o PBA. Ya sea que estés atravesando un despido, con o sin causa, una situación de trabajo en negro, o necesites enviar un telegrama laboral para reclamar tu situación, te acompañamos para que sepas con claridad qué podés reclamar y cómo hacerlo.",
-        "Intervenimos ante el SECLO en la instancia conciliatoria obligatoria, y evaluamos junto a cada cliente si conviene cerrar un acuerdo laboral o avanzar hacia el reclamo judicial por diferencias salariales o indemnizaciones.",
-        "Nos ocupamos también de las consecuencias de los accidentes de trabajo y las enfermedades profesionales, incluyendo reclamos contra la ART y la determinación de incapacidades laborales cuando la cobertura resulta insuficiente.",
+        "Asesoramos en todas las instancias de un conflicto laboral, desde la etapa prejudicial hasta el litigio ante los tribunales de CABA y PBA. Ya sea un despido con o sin causa, una relación laboral no registrada o la necesidad de enviar o responder un telegrama, te explicamos con claridad qué derechos y obligaciones hay en juego y cuál es el mejor camino.",
+        "Intervenimos ante el SECLO en la instancia de conciliación laboral obligatoria, y evaluamos junto a cada cliente si conviene cerrar un acuerdo o avanzar hacia el reclamo judicial por diferencias salariales o indemnizaciones.",
+        "También nos ocupamos de los accidentes de trabajo y las enfermedades profesionales, incluidos los reclamos ante la ART y las comisiones médicas, y la determinación de incapacidades laborales cuando la cobertura resulta insuficiente.",
+        "Además, brindamos asesoramiento preventivo para evitar conflictos: registración, liquidaciones, sanciones y desvinculaciones.",
       ],
     },
     {
       title: "Derecho previsional",
+      showOnHome: true,
       summary:
-        "Te acompañamos en jubilación, retiro y reajuste de haberes ante ANSES o en la vía judicial, con un seguimiento cercano en cada paso del trámite.",
+        "Te acompañamos en jubilaciones, pensiones, retiros y reajuste de haberes, tanto en la vía administrativa como en la judicial, con un seguimiento cercano en cada paso del trámite.",
       imageSrc: "/images/practice/previsional.jpg",
       imageAlt: "Consulta previsional con una persona jubilada",
       paragraphs: [
-        "Acompañamos a nuestros clientes en todo el proceso de jubilación, retiro y reajuste de haberes, tanto en la gestión administrativa ante ANSES como en la vía judicial cuando es necesario. Si estás por jubilarte y querés saber con anticipación cómo te conviene hacerlo, si tu jubilación fue mal liquidada, te la rechazaron, o necesitás iniciar el trámite y no sabés por dónde empezar, te asesoramos en cada paso con un seguimiento cercano y personalizado.",
+        "Acompañamos a nuestros clientes en todo el proceso de jubilación, pensión, retiro y reajuste de haberes, tanto en la vía administrativa (sede administrativa, cajas provinciales y profesionales) como en la vía judicial cuando es necesario. Te asesoramos en cada paso, con un seguimiento cercano y personalizado, en situaciones como estas:",
         "Trabajamos también los reajustes de haberes para quienes ya están jubilados y consideran que su beneficio no refleja correctamente los aportes realizados a lo largo de su vida laboral.",
+      ],
+      bullets: [
+        "Estás por jubilarte y querés saber con anticipación cómo te conviene hacerlo.",
+        "Tu jubilación fue mal liquidada o te la rechazaron.",
+        "Necesitás iniciar el trámite y no sabés por dónde empezar.",
       ],
     },
     {
-      title: "Derecho civil",
+      title: "Derecho civil y de familia",
+      showOnHome: true,
       summary:
-        "Sucesiones, divorcios y alimentos: te explicamos tus opciones con claridad y te acompañamos en cada etapa del proceso.",
+        "Sucesiones, divorcios, alimentos, amparos y más, incluidos casos internacionales. Te explicamos tus opciones con claridad y te acompañamos en cada etapa.",
       imageSrc: "/images/practice/civil.jpg",
       imageAlt: "Asesoramiento en un asunto de derecho civil",
       paragraphs: [
-        "Nos encargamos de sucesiones, divorcios y alimentos, acompañando a nuestros clientes en procesos que suelen ser difíciles de atravesar, con un trato cercano y un asesoramiento claro en cada etapa. Analizamos cada situación de manera estratégica, para que sepas con claridad qué opciones tenés y cuál es el camino más conveniente para tu caso.",
+        "Nos encargamos de sucesiones, divorcios, alimentos, amparos y desalojos, entre otros asuntos civiles. Son procesos que suelen ser difíciles de atravesar, y los acompañamos con un trato cercano y un asesoramiento claro en cada etapa. Analizamos cada situación de manera estratégica, para que sepas qué opciones tenés y cuál es el camino más conveniente para tu caso.",
+        "Intervenimos también en casos con componente internacional: sucesiones con bienes en el exterior, divorcios y alimentos entre personas que viven en distintos países, restitución internacional de niños y reconocimiento de sentencias extranjeras.",
+      ],
+    },
+    {
+      title: "Asesoramiento impositivo",
+      showOnHome: false,
+      summary:
+        "Asesoramos a personas y empresas en sus obligaciones impositivas, con la ventaja de contar con una mirada legal y contable integrada.",
+      imageSrc: "/images/about/solucion-de-problemas.jpg",
+      imageAlt: "Asesoramiento impositivo con mirada legal y contable",
+      paragraphs: [
+        "Asesoramos a personas y empresas en sus obligaciones impositivas, con la ventaja de contar con una mirada legal y contable integrada.",
       ],
     },
   ],

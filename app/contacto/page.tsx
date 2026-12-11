@@ -84,7 +84,7 @@ export default function ContactoPage() {
                     id="fullName"
                     name="fullName"
                     type="text"
-                    className="h-11 rounded-xl border border-border-soft bg-cream/40 px-3 text-sm text-ink outline-none transition-shadow duration-200 focus:border-navy focus:ring-2 focus:ring-navy/15"
+                    className="h-11 rounded-xl border border-border-soft bg-beige px-3 text-sm text-ink outline-none transition-shadow duration-200 focus:border-navy focus:ring-2 focus:ring-navy/15"
                     placeholder="Tu nombre"
                   />
                 </label>
@@ -94,7 +94,7 @@ export default function ContactoPage() {
                     id="email"
                     name="email"
                     type="email"
-                    className="h-11 rounded-xl border border-border-soft bg-cream/40 px-3 text-sm text-ink outline-none transition-shadow duration-200 focus:border-navy focus:ring-2 focus:ring-navy/15"
+                    className="h-11 rounded-xl border border-border-soft bg-beige px-3 text-sm text-ink outline-none transition-shadow duration-200 focus:border-navy focus:ring-2 focus:ring-navy/15"
                     placeholder="tu@email.com"
                   />
                 </label>
@@ -104,9 +104,22 @@ export default function ContactoPage() {
                     id="message"
                     name="message"
                     rows={5}
-                    className="rounded-xl border border-border-soft bg-cream/40 px-3 py-2 text-sm text-ink outline-none transition-shadow duration-200 focus:border-navy focus:ring-2 focus:ring-navy/15"
+                    className="rounded-xl border border-border-soft bg-beige px-3 py-2 text-sm text-ink outline-none transition-shadow duration-200 focus:border-navy focus:ring-2 focus:ring-navy/15"
                     placeholder="Contanos brevemente tu consulta."
                   />
+                </label>
+                <label
+                  className="flex cursor-pointer items-start gap-3 text-sm leading-6 text-ink-muted"
+                  htmlFor="dataConsent"
+                >
+                  <input
+                    id="dataConsent"
+                    name="dataConsent"
+                    type="checkbox"
+                    required
+                    className="mt-1 h-4 w-4 shrink-0 rounded border-border-soft text-navy accent-navy"
+                  />
+                  <span>{firmContent.dataConsentLabel}</span>
                 </label>
                 <button
                   type="submit"

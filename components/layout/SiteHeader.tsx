@@ -64,10 +64,10 @@ export function SiteHeader() {
           isHidden && !isMenuOpen ? "-translate-y-[120%]" : "translate-y-0",
         )}
       >
-        <div className="pointer-events-auto w-full border-y border-navy/10 bg-cream/95 shadow-[0_8px_30px_rgba(6,64,138,0.16)] backdrop-blur-md">
+        <div className="pointer-events-auto w-full border-y border-navy-soft/40 bg-navy shadow-[0_10px_30px_rgba(2,6,23,0.28)]">
           <Container className="flex h-16 items-center justify-between md:h-[4.5rem]">
             <Link href="/" aria-label={`Ir al inicio — ${firmContent.name}`}>
-              <FirmLogo priority />
+              <FirmLogo priority variant="light" />
             </Link>
 
             <nav className="hidden items-center gap-6 md:flex" aria-label="Navegación principal">
@@ -79,8 +79,8 @@ export function SiteHeader() {
                     key={item.href}
                     href={item.href}
                     className={cn(
-                      "text-sm font-medium text-ink-muted transition-colors duration-200 hover:text-ink",
-                      isActive && "text-navy",
+                      "text-sm font-medium text-cream/75 transition-colors duration-200 hover:text-cream",
+                      isActive && "text-cream",
                     )}
                   >
                     {item.label}
@@ -91,7 +91,7 @@ export function SiteHeader() {
 
             <button
               type="button"
-              className="group relative inline-flex h-10 w-10 items-center justify-center rounded-full border border-border-soft text-ink transition-colors duration-200 hover:bg-beige md:hidden"
+              className="group relative inline-flex h-10 w-10 items-center justify-center rounded-full border border-cream/35 text-cream transition-colors duration-200 hover:bg-cream/10 md:hidden"
               onClick={() => setIsMenuOpen((current) => !current)}
               aria-expanded={isMenuOpen}
               aria-controls="mobile-menu"
@@ -125,14 +125,14 @@ export function SiteHeader() {
             <motion.aside
               id="mobile-menu"
               aria-label="Navegación móvil"
-              className="fixed inset-y-0 left-0 z-[70] w-[84%] max-w-xs border-r border-border-soft bg-cream p-6 shadow-lg md:hidden"
+              className="fixed inset-y-0 left-0 z-[70] w-[84%] max-w-xs border-r border-navy-soft/40 bg-navy p-6 shadow-lg md:hidden"
               initial={reduceMotion ? false : { x: "-100%" }}
               animate={{ x: 0 }}
               exit={reduceMotion ? undefined : { x: "-100%" }}
               transition={{ duration: 0.3, ease: "easeOut" }}
             >
               <Link href="/" onClick={() => setIsMenuOpen(false)}>
-                <FirmLogo />
+                <FirmLogo variant="light" />
               </Link>
               <nav className="mt-8 flex flex-col gap-1">
                 {navItems.map((item) => {
@@ -144,9 +144,9 @@ export function SiteHeader() {
                       href={item.href}
                       onClick={() => setIsMenuOpen(false)}
                       className={cn(
-                        "rounded-xl px-3 py-3 text-base font-medium text-ink",
-                        "transition-colors duration-200 hover:bg-beige",
-                        isActive && "bg-beige text-navy",
+                        "rounded-xl px-3 py-3 text-base font-medium text-cream/85",
+                        "transition-colors duration-200 hover:bg-cream/10 hover:text-cream",
+                        isActive && "bg-cream/15 text-cream",
                       )}
                     >
                       {item.label}

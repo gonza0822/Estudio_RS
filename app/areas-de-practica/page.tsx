@@ -65,9 +65,20 @@ export default function AreasDePracticaPage() {
                     )}
                   >
                     <h2 className="font-serif text-xl font-semibold text-cream">{area.title}</h2>
-                    <div className="mt-3 space-y-4 text-justify text-sm leading-7 text-cream/85">
+                    <div className="mt-3 space-y-4 text-pretty text-sm leading-7 text-cream/85">
                       {area.paragraphs.map((paragraph, paragraphIndex) => (
-                        <p key={`${area.title}-${paragraphIndex}`}>{paragraph}</p>
+                        <div key={`${area.title}-${paragraphIndex}`} className="space-y-3">
+                          <p>{paragraph}</p>
+                          {"bullets" in area &&
+                          area.bullets &&
+                          paragraphIndex === 0 ? (
+                            <ul className="list-disc space-y-2 pl-5">
+                              {area.bullets.map((bullet) => (
+                                <li key={bullet}>{bullet}</li>
+                              ))}
+                            </ul>
+                          ) : null}
+                        </div>
                       ))}
                     </div>
                   </div>

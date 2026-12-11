@@ -5,12 +5,16 @@ import { firmContent } from "@/lib/content/siteContent";
 type FirmLogoProps = {
   className?: string;
   priority?: boolean;
-  /** Kept for call-site compatibility; the brand mark is a fixed navy wordmark. */
+  /** `light` inverts the navy mark for dark backgrounds. */
   variant?: "light" | "dark";
 };
 
 /** Renders the firm logo mark for header and footer. */
-export function FirmLogo({ className, priority = false }: FirmLogoProps) {
+export function FirmLogo({
+  className,
+  priority = false,
+  variant = "dark",
+}: FirmLogoProps) {
   return (
     <span className={cn("inline-flex items-center", className)}>
       <Image
@@ -18,7 +22,10 @@ export function FirmLogo({ className, priority = false }: FirmLogoProps) {
         alt={firmContent.name}
         width={631}
         height={144}
-        className="h-12 w-auto md:h-14"
+        className={cn(
+          "h-12 w-auto md:h-14",
+          variant === "light" && "brightness-0 invert",
+        )}
         priority={priority}
       />
     </span>

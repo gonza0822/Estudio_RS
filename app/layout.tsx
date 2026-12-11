@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Outfit, Playfair_Display, Work_Sans } from "next/font/google";
+import { IntroProvider } from "@/components/layout/IntroProvider";
+import { IntroSplash } from "@/components/layout/IntroSplash";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { buildPageMetadata, firmContent } from "@/lib/content/siteContent";
@@ -28,7 +30,7 @@ export const metadata: Metadata = buildPageMetadata(
 
 export const viewport: Viewport = {
   colorScheme: "light",
-  themeColor: "#f3f7fb",
+  themeColor: "#f8fafc",
 };
 
 export default function RootLayout({
@@ -43,11 +45,14 @@ export default function RootLayout({
       style={{ colorScheme: "light" }}
     >
       <body className="min-h-full bg-surface font-sans text-ink">
-        <div className="flex min-h-full flex-col">
-          <SiteHeader />
-          <main className="flex-1">{children}</main>
-          <SiteFooter />
-        </div>
+        <IntroProvider>
+          <IntroSplash />
+          <div className="flex min-h-full flex-col">
+            <SiteHeader />
+            <main className="flex-1">{children}</main>
+            <SiteFooter />
+          </div>
+        </IntroProvider>
       </body>
     </html>
   );

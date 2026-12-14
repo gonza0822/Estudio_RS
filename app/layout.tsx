@@ -20,7 +20,6 @@ const workSans = Work_Sans({
 const playfairDisplay = Playfair_Display({
   variable: "--font-playfair",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
 });
 
 export const metadata: Metadata = buildPageMetadata(

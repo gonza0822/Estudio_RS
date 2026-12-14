@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { ContactForm } from "@/components/sections/ContactForm";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -75,60 +76,7 @@ export default function ContactoPage() {
           </div>
 
           <Reveal className="h-full" delay={0.08}>
-            <form className="flex h-full flex-col rounded-2xl border border-border-soft bg-surface/95 p-7 backdrop-blur-[2px]">
-              <h2 className="font-serif text-xl font-semibold text-ink">Escribinos</h2>
-              <div className="mt-5 grid gap-4">
-                <label className="grid gap-2 text-sm font-medium text-ink" htmlFor="fullName">
-                  Nombre y apellido
-                  <input
-                    id="fullName"
-                    name="fullName"
-                    type="text"
-                    className="h-11 rounded-xl border border-border-soft bg-beige px-3 text-sm text-ink outline-none transition-shadow duration-200 focus:border-navy focus:ring-2 focus:ring-navy/15"
-                    placeholder="Tu nombre"
-                  />
-                </label>
-                <label className="grid gap-2 text-sm font-medium text-ink" htmlFor="email">
-                  Email
-                  <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    className="h-11 rounded-xl border border-border-soft bg-beige px-3 text-sm text-ink outline-none transition-shadow duration-200 focus:border-navy focus:ring-2 focus:ring-navy/15"
-                    placeholder="tu@email.com"
-                  />
-                </label>
-                <label className="grid gap-2 text-sm font-medium text-ink" htmlFor="message">
-                  Mensaje
-                  <textarea
-                    id="message"
-                    name="message"
-                    rows={5}
-                    className="rounded-xl border border-border-soft bg-beige px-3 py-2 text-sm text-ink outline-none transition-shadow duration-200 focus:border-navy focus:ring-2 focus:ring-navy/15"
-                    placeholder="Contanos brevemente tu consulta."
-                  />
-                </label>
-                <label
-                  className="flex cursor-pointer items-start gap-3 text-sm leading-6 text-ink-muted"
-                  htmlFor="dataConsent"
-                >
-                  <input
-                    id="dataConsent"
-                    name="dataConsent"
-                    type="checkbox"
-                    required
-                    className="mt-1 h-4 w-4 shrink-0 rounded border-border-soft text-navy accent-navy"
-                  />
-                  <span>{firmContent.dataConsentLabel}</span>
-                </label>
-                <button
-                  type="submit"
-                  className="mt-2 h-11 rounded-full bg-navy px-4 text-sm font-semibold text-cream transition-colors duration-200 hover:bg-navy-soft"
-                >
-                  Enviar consulta
-                </button>
-              </div>
-            </form>
+            <ContactForm />
           </Reveal>
         </div>
       </Container>

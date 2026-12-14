@@ -24,7 +24,7 @@ type WaveLine = {
 const LINE_COUNT = 16;
 const STEP = 8;
 const LINE_GROUPS = [
-  { color: "6,64,138", min: 0.12, max: 0.3 },
+  { color: "11,42,85", min: 0.12, max: 0.3 },
   { color: "26,102,196", min: 0.08, max: 0.2 },
 ] as const;
 

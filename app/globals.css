@@ -2,7 +2,7 @@
 
 :root {
   color-scheme: only light;
-  --navy: #06408a;
+  --navy: #0b2a55;
   --navy-soft: #1a66c4;
   --cream: #ffffff;
   --beige: #f1f5f9;
@@ -21,7 +21,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: only light;
-    --navy: #06408a;
+    --navy: #0b2a55;
     --navy-soft: #1a66c4;
     --cream: #ffffff;
     --beige: #f1f5f9;
